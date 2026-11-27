@@ -5,21 +5,21 @@
 class Yoyo < Formula
   desc "CLI for deploying to Yoyo"
   homepage "https://yoyo.codes"
-  version "0.2.0"
+  version "0.3.0"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/yoyo-codes/cli/releases/download/v0.2.0/yoyo_0.2.0_darwin_amd64.tar.gz"
-      sha256 "2d6d7dd560ec9d945cbbcdea6235f11fd5165b8492eb7abc46afe71252fa3d5c"
+      url "https://github.com/yoyo-codes/cli/releases/download/v0.3.0/yoyo_0.3.0_darwin_amd64.tar.gz"
+      sha256 "f82f9d2adaaf0de4b0525936f9de0bd455dca19e90f70e077a82773132a5aa05"
 
       define_method(:install) do
         bin.install "yoyo"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/yoyo-codes/cli/releases/download/v0.2.0/yoyo_0.2.0_darwin_arm64.tar.gz"
-      sha256 "e266977e6500b7fb325f05ebe10d3f1c0877268e720b8d127dcbd87eb9f42faf"
+      url "https://github.com/yoyo-codes/cli/releases/download/v0.3.0/yoyo_0.3.0_darwin_arm64.tar.gz"
+      sha256 "eda0c16d6d2f8660e9be6236deb6d430378d29c9cbd68f759bc946b7b3efe4e4"
 
       define_method(:install) do
         bin.install "yoyo"
@@ -29,15 +29,15 @@ class Yoyo < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/yoyo-codes/cli/releases/download/v0.2.0/yoyo_0.2.0_linux_amd64.tar.gz"
-      sha256 "7dcfc8f770bd4e0f446812c604a5a481e43d00cb336450af70ba008d1eec6759"
+      url "https://github.com/yoyo-codes/cli/releases/download/v0.3.0/yoyo_0.3.0_linux_amd64.tar.gz"
+      sha256 "cc6885f8cbeb65c0dd22fe5420233ddef75c8c8273055e71340250e758e4c671"
       define_method(:install) do
         bin.install "yoyo"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/yoyo-codes/cli/releases/download/v0.2.0/yoyo_0.2.0_linux_arm64.tar.gz"
-      sha256 "259749863b92dcb02fddc40e466974df20224255554a0eba8d3c16e4f428f3db"
+      url "https://github.com/yoyo-codes/cli/releases/download/v0.3.0/yoyo_0.3.0_linux_arm64.tar.gz"
+      sha256 "49eb67ec4dea5e3fa2acac39bba57f58328c0935dadff81ebb351a77e4c6eee7"
       define_method(:install) do
         bin.install "yoyo"
       end
